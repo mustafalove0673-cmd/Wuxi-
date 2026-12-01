@@ -1,0 +1,6 @@
+{
+  "name": "Baki Minimalist Tema",
+  "description": "Ağaçlar ve bulutlar eşliğinde cam efektli, animasyonlu minimalist Baki tema arayüzü.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

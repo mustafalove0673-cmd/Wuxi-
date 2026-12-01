@@ -1,0 +1,198 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display-syne: 'Syne', sans-serif;
+  }
+
+  html,
+  body,
+  #root,
+  button,
+  time,
+  input,
+  select,
+  textarea,
+  span {
+    font-family: var(--font-display-syne);
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow: hidden;
+  }
+}
+
+@keyframes glass-sheen-horizontal {
+  0% {
+    transform: translateX(-140%) skewX(-18deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.75;
+  }
+  55% {
+    opacity: 0.85;
+  }
+  80% {
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(260%) skewX(-18deg);
+    opacity: 0;
+  }
+}
+
+@keyframes cloud-drift-slow {
+  0% {
+    transform: translate3d(-12%, 0, 0);
+  }
+  50% {
+    transform: translate3d(8%, -4px, 0);
+  }
+  100% {
+    transform: translate3d(-12%, 0, 0);
+  }
+}
+
+@keyframes cloud-drift-medium {
+  0% {
+    transform: translate3d(10%, 0, 0);
+  }
+  50% {
+    transform: translate3d(-14%, 5px, 0);
+  }
+  100% {
+    transform: translate3d(10%, 0, 0);
+  }
+}
+
+@keyframes cloud-drift-fast {
+  0% {
+    transform: translate3d(-18%, 2px, 0);
+  }
+  50% {
+    transform: translate3d(16%, -3px, 0);
+  }
+  100% {
+    transform: translate3d(-18%, 2px, 0);
+  }
+}
+
+@keyframes tree-sway-gentle {
+  0%,
+  100% {
+    transform: rotate(-0.8deg) skewX(-0.3deg);
+  }
+  50% {
+    transform: rotate(0.9deg) skewX(0.4deg);
+  }
+}
+
+@keyframes tree-sway-soft {
+  0%,
+  100% {
+    transform: rotate(0.6deg);
+  }
+  50% {
+    transform: rotate(-0.7deg);
+  }
+}
+
+@keyframes baki-shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes horizontal-drawer-in {
+  0% {
+    opacity: 0;
+    transform: translateX(-14px) scaleX(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scaleX(1);
+  }
+}
+
+@keyframes balance-enter {
+  0% {
+    opacity: 0.7;
+    transform: translateY(4px) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-glass-sheen {
+  animation: glass-sheen-horizontal 4.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.animate-cloud-slow {
+  animation: cloud-drift-slow 38s ease-in-out infinite;
+}
+
+.animate-cloud-medium {
+  animation: cloud-drift-medium 27s ease-in-out infinite;
+}
+
+.animate-cloud-fast {
+  animation: cloud-drift-fast 21s ease-in-out infinite;
+}
+
+.animate-tree-sway-1 {
+  transform-origin: bottom center;
+  animation: tree-sway-gentle 7.5s ease-in-out infinite;
+}
+
+.animate-tree-sway-2 {
+  transform-origin: bottom center;
+  animation: tree-sway-soft 9.2s ease-in-out infinite;
+}
+
+.animate-baki-shimmer {
+  background-size: 200% 200%;
+  animation: baki-shimmer 7s ease-in-out infinite;
+}
+
+.animate-horizontal-drawer {
+  transform-origin: left center;
+  animation: horizontal-drawer-in 260ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-balance-enter {
+  animation: balance-enter 280ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.font-wide-custom {
+  font-family: var(--font-display-syne);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-glass-sheen,
+  .animate-cloud-slow,
+  .animate-cloud-medium,
+  .animate-cloud-fast,
+  .animate-tree-sway-1,
+  .animate-tree-sway-2,
+  .animate-baki-shimmer,
+  .animate-horizontal-drawer,
+  .animate-balance-enter {
+    animation: none !important;
+  }
+}
